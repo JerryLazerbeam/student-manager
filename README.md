@@ -2,6 +2,8 @@
 
 Application for managing students.
 
+Built using Express.
+
 ## Getting started
 
 1. Install dependencies
